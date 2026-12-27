@@ -1,0 +1,5960 @@
+{
+ "wall": 1797278400.0,
+ "scenarios": [
+  {
+   "name": "k_fok_buy_yes_filled",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "2.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4500",
+        "average_fee_paid": "0.0174"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_fok_buy_no_filled_yes_price",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "no",
+      "price": 0.37,
+      "count": 3,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": 0.63,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "3.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.6300",
+        "average_fee_paid": "0.0163"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_fok_buy_no_filled_no_price",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "no",
+      "price": 0.37,
+      "count": 3,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": 0.63,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "3.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.3600",
+        "average_fee_paid": "0.0500"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_fok_fee_is_total",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 4,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "4.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4500",
+        "average_fee_paid": "0.0693"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_fill_no_price",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "2.00",
+        "remaining_count": "0.00"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_fok_no_fill_409",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       409,
+       {
+        "error": {
+         "code": "fill_or_kill_insufficient_resting_volume",
+         "message": "no"
+        }
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_reject_400",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       400,
+       {
+        "error": {
+         "code": "invalid_order",
+         "message": "bad price",
+         "details": "tick"
+        }
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_timeout_lookup_found_filled",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       "neterr"
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders",
+       200,
+       {
+        "orders": []
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders",
+       200,
+       {
+        "orders": [
+         {
+          "order_id": "ko-1",
+          "client_order_id": "pmpk-0000000000000000000000a1",
+          "ticker": "KXBTCD-26DEC1417-T104999.99",
+          "status": "executed",
+          "fill_count_fp": "2.00",
+          "remaining_count_fp": "0.00",
+          "taker_fill_cost_dollars": "0.9000",
+          "taker_fees_dollars": "0.0348"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_timeout_lookup_empty_ambiguous",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       "neterr"
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders",
+       200,
+       {
+        "orders": []
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders",
+       200,
+       {
+        "orders": []
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders",
+       200,
+       {
+        "orders": []
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/fills",
+       200,
+       {
+        "fills": []
+       }
+      ]
+     ]
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 1,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t2",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a2"
+     },
+     "script": []
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_503_lookup_no_fill",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       503,
+       {}
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders",
+       200,
+       {
+        "orders": [
+         {
+          "order_id": "ko-1",
+          "client_order_id": "pmpk-0000000000000000000000a1",
+          "ticker": "KXBTCD-26DEC1417-T104999.99",
+          "status": "canceled",
+          "fill_count_fp": "0.00",
+          "remaining_count_fp": "0.00"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_dup_lookup_found",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       409,
+       {
+        "error": {
+         "code": "order_already_exists"
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders",
+       200,
+       {
+        "orders": [
+         {
+          "order_id": "ko-1",
+          "client_order_id": "pmpk-0000000000000000000000a1",
+          "ticker": "KXBTCD-26DEC1417-T104999.99",
+          "status": "executed",
+          "fill_count_fp": "2.00",
+          "remaining_count_fp": "0.00",
+          "taker_fill_cost_dollars": "0.9000"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_429_no_resend",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       429,
+       {}
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "2.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4500",
+        "average_fee_paid": "0.0174"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": "stricter_429"
+  },
+  {
+   "name": "k_401_auth",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       401,
+       {
+        "error": {
+         "code": "authentication_error"
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 1,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a2"
+     },
+     "script": []
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_ioc_hedge_partial_cancel",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.52,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.52,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "1.00",
+        "remaining_count": "1.00",
+        "average_fill_price": "0.5200",
+        "average_fee_paid": "0.0175"
+       }
+      ],
+      [
+       "DELETE",
+       "/trade-api/v2/portfolio/events/orders/ko-1",
+       200,
+       {}
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders/ko-1",
+       200,
+       {
+        "order": {
+         "order_id": "ko-1",
+         "client_order_id": "pmpk-0000000000000000000000a1",
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "canceled",
+         "fill_count_fp": "1.00",
+         "remaining_count_fp": "0.00",
+         "taker_fill_cost_dollars": "0.5200",
+         "taker_fees_dollars": "0.0175"
+        }
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_ioc_lookup_resting_cancel",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.52,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.52,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       500,
+       {}
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders",
+       200,
+       {
+        "orders": [
+         {
+          "order_id": "ko-1",
+          "client_order_id": "pmpk-0000000000000000000000a1",
+          "ticker": "KXBTCD-26DEC1417-T104999.99",
+          "status": "resting",
+          "fill_count_fp": "0.00",
+          "remaining_count_fp": "2.00"
+         }
+        ]
+       }
+      ],
+      [
+       "DELETE",
+       "/trade-api/v2/portfolio/events/orders/ko-1",
+       200,
+       {}
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/orders/ko-1",
+       200,
+       {
+        "order": {
+         "order_id": "ko-1",
+         "client_order_id": "pmpk-0000000000000000000000a1",
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "canceled",
+         "fill_count_fp": "0.00",
+         "remaining_count_fp": "0.00"
+        }
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_entry_then_unwind",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "2.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4500",
+        "average_fee_paid": "0.0174"
+       }
+      ]
+     ]
+    },
+    {
+     "op": "advance",
+     "s": 3.0
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.4,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "sell",
+      "purpose": "unwind",
+      "bbo": {
+       "bid": 0.4,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": 0.45,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a2"
+     },
+     "script": [
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-2",
+        "fill_count": "2.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4000",
+        "average_fee_paid": "0.0168"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_unwind_no_position",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.4,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "sell",
+      "purpose": "unwind",
+      "bbo": {
+       "bid": 0.4,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": 0.45,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/positions",
+       200,
+       {
+        "market_positions": []
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_leg_cap",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 5,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_leg_cap_fee_edge",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.49,
+      "count": 4,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.49,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_unwind_cap",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.4,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "sell",
+      "purpose": "unwind",
+      "bbo": {
+       "bid": 0.4,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": 0.9,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_daily_loss_entry_blocked_hedge_ok",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "losses_today": 3.0,
+    "peer_losses": 2.0
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "2.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4500",
+        "average_fee_paid": "0.0174"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_unhedged_cap",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "peer_unhedged": {
+     "x9": {
+      "usd": 9.5,
+      "ago": 2
+     }
+    }
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_unhedged_overdue",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "unhedged": {
+     "old": {
+      "usd": 0.9,
+      "ago": 11
+     }
+    }
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_orders_per_day",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "orders_today": 300
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": []
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_kill_manual_grace_hedge",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "unhedged": {
+     "t1": {
+      "usd": 0.9,
+      "ago": 4
+     }
+    },
+    "kill": {
+     "content": "",
+     "age": 2
+    }
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "2.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4500",
+        "average_fee_paid": "0.0174"
+       }
+      ]
+     ]
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 1,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t2",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a2"
+     },
+     "script": []
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_kill_auto_blocks_hedge",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "unhedged": {
+     "t1": {
+      "usd": 0.9,
+      "ago": 4
+     }
+    },
+    "kill": {
+     "content": "2026-12-14 ambiguous",
+     "age": 2
+    }
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_kill_after_open_blocks",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "unhedged": {
+     "t1": {
+      "usd": 0.9,
+      "ago": 1
+     }
+    },
+    "kill": {
+     "content": "",
+     "age": 3
+    }
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_kill_grace_expired",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "unhedged": {
+     "t1": {
+      "usd": 0.9,
+      "ago": 15
+     }
+    },
+    "kill": {
+     "content": "",
+     "age": 13
+    }
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_no_arm",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "arm": false
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_wrong_arm_phrase",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "arm_text": "ARM KALSHI"
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_live_disabled",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {
+    "live_enabled": false
+   },
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_date_guard",
+   "venue": "kalshi",
+   "wall": 1798920000.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_throttle_two_orders",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "last_order_ago": 0.4
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ],
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-1",
+        "fill_count": "2.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4500",
+        "average_fee_paid": "0.0174"
+       }
+      ]
+     ]
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 1,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a2"
+     },
+     "script": [
+      [
+       "POST",
+       "/trade-api/v2/portfolio/events/orders",
+       201,
+       {
+        "order_id": "ko-2",
+        "fill_count": "1.00",
+        "remaining_count": "0.00",
+        "average_fill_price": "0.4500",
+        "average_fee_paid": "0.0087"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_fractional_count",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 1.5,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_collar_above_ask",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.5,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.46,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_bbo_stale",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 61
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_shard_mismatch",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 0,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 0,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_balance_short",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "1.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_exchange_inactive",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": false,
+          "trading_active": false
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_sell_not_unwind",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "sell",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": 0.45,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_pending_journal",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {
+    "pending": {
+     "pmpk-old": {
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "t": 1797278300.0
+     }
+    }
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_market_not_active",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.45,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.45,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "closed",
+         "exchange_index": 2
+        }
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "k_off_tick",
+   "venue": "kalshi",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "KXBTCD-26DEC1417-T104999.99",
+      "yes_no": "yes",
+      "price": 0.455,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.455,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": "crypto",
+      "idem": "pmpk-0000000000000000000000a1"
+     },
+     "script": [
+      [
+       "GET",
+       "/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+       200,
+       {
+        "market": {
+         "ticker": "KXBTCD-26DEC1417-T104999.99",
+         "status": "active",
+         "exchange_index": 2,
+         "price_ranges": [
+          {
+           "start": "0.0000",
+           "end": "1.0000",
+           "step": "0.0100"
+          }
+         ]
+        }
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/exchange/status",
+       200,
+       {
+        "exchange_active": true,
+        "trading_active": true,
+        "exchange_index_statuses": [
+         {
+          "exchange_index": 2,
+          "exchange_active": true,
+          "trading_active": true
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/trade-api/v2/portfolio/balance",
+       200,
+       {
+        "balance_dollars": "50.0"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_ioc_buy_yes_filled",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_FILL",
+          "lastShares": "2",
+          "lastPx": {
+           "value": "0.55",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_FILLED",
+           "cumQuantity": "2",
+           "avgPx": {
+            "value": "0.55",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_ioc_buy_no_partial",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "no",
+      "price": 0.4,
+      "count": 3,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": 0.6,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_PARTIAL_FILL",
+          "lastShares": "1",
+          "lastPx": {
+           "value": "0.6",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_PARTIALLY_FILLED",
+           "cumQuantity": "1",
+           "avgPx": {
+            "value": "0.6",
+            "currency": "USD"
+           }
+          }
+         },
+         {
+          "type": "EXECUTION_TYPE_CANCELED",
+          "lastShares": "0",
+          "lastPx": {
+           "value": "0",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_CANCELED",
+           "cumQuantity": "1",
+           "avgPx": {
+            "value": "0.6",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_ioc_no_fill",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_CANCELED",
+          "lastShares": "0",
+          "lastPx": {
+           "value": "0",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_CANCELED",
+           "cumQuantity": "0",
+           "avgPx": null
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_ioc_two_fills_fee_cap",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 3,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_PARTIAL_FILL",
+          "lastShares": "1",
+          "lastPx": {
+           "value": "0.55",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_PARTIALLY_FILLED",
+           "cumQuantity": "1",
+           "avgPx": {
+            "value": "0.55",
+            "currency": "USD"
+           }
+          }
+         },
+         {
+          "type": "EXECUTION_TYPE_FILL",
+          "lastShares": "2",
+          "lastPx": {
+           "value": "0.55",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_FILLED",
+           "cumQuantity": "3",
+           "avgPx": {
+            "value": "0.55",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_commission_reported",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_FILL",
+          "lastShares": "2",
+          "lastPx": {
+           "value": "0.55",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_FILLED",
+           "cumQuantity": "2",
+           "avgPx": {
+            "value": "0.55",
+            "currency": "USD"
+           },
+           "commissionNotionalTotalCollected": {
+            "value": "0.05",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_reject_400",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       400,
+       {
+        "code": 3,
+        "message": "insufficient buying power",
+        "details": [
+         {
+          "reason": "INSUFFICIENT_FUNDS"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_latency_reject",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       400,
+       {
+        "code": 9,
+        "message": "Order Processing Max Delay Exceeded"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_503_unknown_resolved",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       503,
+       {
+        "code": 14,
+        "message": "unavailable",
+        "details": [
+         {
+          "reason": "ORDER_OUTCOME_UNKNOWN"
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/v1/orders/open",
+       200,
+       {
+        "orders": [
+         {
+          "id": "pm-9",
+          "marketSlug": "btc-up-dec14-1700",
+          "state": "ORDER_STATE_NEW",
+          "intent": "ORDER_INTENT_BUY_LONG",
+          "price": {
+           "value": "0.55"
+          },
+          "quantity": 2
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/v1/portfolio/activities",
+       200,
+       {
+        "activities": []
+       }
+      ],
+      [
+       "GET",
+       "/v1/order/pm-9",
+       200,
+       {
+        "order": {
+         "id": "pm-9",
+         "marketSlug": "btc-up-dec14-1700",
+         "state": "ORDER_STATE_FILLED",
+         "cumQuantity": "2",
+         "avgPx": {
+          "value": "0.55"
+         },
+         "intent": "ORDER_INTENT_BUY_LONG",
+         "quantity": 2
+        }
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_neterr_ambiguous",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       "neterr"
+      ],
+      [
+       "GET",
+       "/v1/orders/open",
+       200,
+       {
+        "orders": []
+       }
+      ],
+      [
+       "GET",
+       "/v1/portfolio/activities",
+       200,
+       {
+        "activities": []
+       }
+      ]
+     ]
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 1,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-2"
+     },
+     "script": []
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_aborted_no_resend",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       409,
+       {
+        "code": 10,
+        "message": "aborted"
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_FILL",
+          "lastShares": "2",
+          "lastPx": {
+           "value": "0.55",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_FILLED",
+           "cumQuantity": "2",
+           "avgPx": {
+            "value": "0.55",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/v1/orders/open",
+       200,
+       {
+        "orders": []
+       }
+      ],
+      [
+       "GET",
+       "/v1/portfolio/activities",
+       200,
+       {
+        "activities": []
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": "stricter_aborted"
+  },
+  {
+   "name": "p_fok_refused",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "fill_or_kill",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v2/orders",
+       400,
+       {
+        "code": 3,
+        "message": "FOK orders are disabled"
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": "stricter_fok"
+  },
+  {
+   "name": "p_429_no_resend",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       429,
+       {}
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_FILL",
+          "lastShares": "2",
+          "lastPx": {
+           "value": "0.55",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_FILLED",
+           "cumQuantity": "2",
+           "avgPx": {
+            "value": "0.55",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": "stricter_429"
+  },
+  {
+   "name": "p_401_auth",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       401,
+       {}
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_pending_settle",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [],
+        "pending": true
+       }
+      ],
+      [
+       "GET",
+       "/v1/order/pm-1",
+       200,
+       {
+        "order": {
+         "id": "pm-1",
+         "marketSlug": "btc-up-dec14-1700",
+         "state": "ORDER_STATE_PENDING_NEW",
+         "cumQuantity": "0"
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/order/pm-1",
+       200,
+       {
+        "order": {
+         "id": "pm-1",
+         "marketSlug": "btc-up-dec14-1700",
+         "state": "ORDER_STATE_FILLED",
+         "cumQuantity": "2",
+         "avgPx": {
+          "value": "0.55"
+         }
+        }
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_unwind_no_position",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.5,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "sell",
+      "purpose": "unwind",
+      "bbo": {
+       "bid": 0.5,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": 0.55,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "GET",
+       "/v1/portfolio/positions",
+       200,
+       {
+        "positions": {}
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_entry_then_unwind",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_FILL",
+          "lastShares": "2",
+          "lastPx": {
+           "value": "0.55",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_FILLED",
+           "cumQuantity": "2",
+           "avgPx": {
+            "value": "0.55",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "op": "advance",
+     "s": 2.0
+    },
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.5,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "sell",
+      "purpose": "unwind",
+      "bbo": {
+       "bid": 0.5,
+       "ask": null,
+       "ts_ago": 0.5
+      },
+      "entry_price": 0.55,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-2"
+     },
+     "script": [
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-2",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_FILL",
+          "lastShares": "2",
+          "lastPx": {
+           "value": "0.5",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-2",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_FILLED",
+           "cumQuantity": "2",
+           "avgPx": {
+            "value": "0.5",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_leg_cap",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.5,
+      "count": 4,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.5,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_maintenance",
+   "venue": "pm",
+   "wall": 1797507000.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_off_tick",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.555,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.555,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_market_closed",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_CLOSED",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_balance_short",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 1.0,
+          "currentBalance": 1.0
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_daily_loss_entry",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {
+    "peer_losses": 5.0
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "entry",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_kill_manual_grace",
+   "venue": "pm",
+   "wall": 1797278400.0,
+   "pre": {
+    "peer_unhedged": {
+     "t1": {
+      "usd": 0.9,
+      "ago": 5
+     }
+    },
+    "kill": {
+     "content": "",
+     "age": 1
+    }
+   },
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ],
+      [
+       "POST",
+       "/v1/orders",
+       200,
+       {
+        "id": "pm-1",
+        "executions": [
+         {
+          "type": "EXECUTION_TYPE_FILL",
+          "lastShares": "2",
+          "lastPx": {
+           "value": "0.55",
+           "currency": "USD"
+          },
+          "order": {
+           "id": "pm-1",
+           "marketSlug": "btc-up-dec14-1700",
+           "state": "ORDER_STATE_FILLED",
+           "cumQuantity": "2",
+           "avgPx": {
+            "value": "0.55",
+            "currency": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  },
+  {
+   "name": "p_date_guard",
+   "venue": "pm",
+   "wall": 1798920000.0,
+   "pre": {},
+   "cfg": {},
+   "steps": [
+    {
+     "op": "place",
+     "args": {
+      "mkt": "btc-up-dec14-1700",
+      "yes_no": "yes",
+      "price": 0.55,
+      "count": 2,
+      "tif": "immediate_or_cancel",
+      "action": "buy",
+      "purpose": "hedge",
+      "bbo": {
+       "bid": null,
+       "ask": 0.55,
+       "ts_ago": 0.5
+      },
+      "entry_price": null,
+      "market": null,
+      "intent_id": "t1",
+      "category": null,
+      "idem": "pmus-00000000000000000000000000000001"
+     },
+     "script": [
+      [
+       "GET",
+       "/v1/market/slug/btc-up-dec14-1700",
+       200,
+       {
+        "market": {
+         "slug": "btc-up-dec14-1700",
+         "status": "MARKET_STATUS_OPEN",
+         "orderPriceMinTickSize": 0.01,
+         "minimumTradeQty": 1
+        }
+       }
+      ],
+      [
+       "GET",
+       "/v1/account/balances",
+       200,
+       {
+        "balances": [
+         {
+          "currency": "USD",
+          "buyingPower": 50.0,
+          "currentBalance": 50.0
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "expect_diff": null
+  }
+ ]
+}

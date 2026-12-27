@@ -1,0 +1,95 @@
+[package]
+name = "pm-rust"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+resolver = "3"
+description = "Latency-critical path (feeds, books, decision, order bytes) for the Kalshi <-> Polymarket US arb trader"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "pmr"
+path = "src/main.rs"
+
+[[bin]]
+name = "pmr-replay"
+path = "src/bin/replay.rs"
+
+[[bin]]
+name = "pmr-demo-check"
+path = "src/bin/demo_check.rs"
+
+[[bin]]
+name = "pmr-discord-test"
+path = "src/bin/discord_test.rs"
+
+[[bin]]
+name = "pmr-bench"
+path = "src/bin/bench.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sonic-rs = "0.3"
+rust_decimal = "1"
+ed25519-dalek = { version = "2", features = ["pkcs8", "pem"] }
+base64 = "0.22"
+csv = "1"
+flate2 = "1"
+rustc-hash = "2"
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "net", "time", "macros", "sync", "io-util"] }
+tokio-tungstenite = { version = "0.24", default-features = false, features = ["connect", "rustls-tls-webpki-roots"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+rand = "0.8"
+regex = "1"
+rsa = { version = "0.9", features = ["sha2"] }
+sha2 = "0.10"
+ring = "0.17"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+webpki-roots = { version = "0.26", optional = true }
+
+[features]
+default = []
+# the TLS order path (live order sending). Without it the binary cannot open an order connection.
+live = ["dep:webpki-roots"]
+# local mock servers / plain-TCP redirects for the order-latency bench (never in a deploy build)
+mock = []
+
+[dev-dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
+
+[[bin]]
+name = "pmr-disc-bench"
+path = "src/bin/disc_bench.rs"
+
+[[bin]]
+name = "pmr-flat-check"
+path = "src/bin/flat_check.rs"
+required-features = ["live"]
+
+[[bin]]
+name = "pmr-sell-once"
+path = "src/bin/sell_once.rs"
+required-features = ["live"]
+
+[[bin]]
+name = "pmr-order-info"
+path = "src/bin/order_info.rs"
+required-features = ["live"]
+
+[[bin]]
+name = "pmr-open-orders"
+path = "src/bin/open_orders.rs"
+required-features = ["live"]
+
+[[bin]]
+name = "pmr-maker-shadow"
+path = "src/bin/maker_shadow.rs"

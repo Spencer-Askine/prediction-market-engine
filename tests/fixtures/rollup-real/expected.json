@@ -1,0 +1,130 @@
+{
+ "paper": {
+  "summary": {
+   "date": "2026-12-14",
+   "generated_et": "2026-12-14 21:34:19",
+   "mode": "paper",
+   "fee_regime": "promo",
+   "fee_note": "PM US 0.0695 charged, 70% rebated (net 0.02085); Kalshi 0.07",
+   "normal_1_to_5pct": {
+    "attempts": 45,
+    "trades_filled": 14,
+    "fully_hedged": 11,
+    "leg1_missed": 31,
+    "leg2_missed_or_partial": 3,
+    "unwinds": 3,
+    "naked_contracts": 3,
+    "contracts_hedged": 38,
+    "wagered_usd": 47.85,
+    "expected_pnl_usd": -0.8009,
+    "unwind_pnl_usd": -2.5824,
+    "settled": 12,
+    "pending_settlement": 0,
+    "realized_pnl_usd": 1.3165
+   },
+   "over_5pct_bucket": {
+    "attempts": 3,
+    "trades_filled": 0,
+    "fully_hedged": 0,
+    "leg1_missed": 3,
+    "leg2_missed_or_partial": 0,
+    "unwinds": 0,
+    "naked_contracts": 0,
+    "contracts_hedged": 0,
+    "wagered_usd": 0.0,
+    "expected_pnl_usd": 0.0,
+    "unwind_pnl_usd": 0.0,
+    "settled": 0,
+    "pending_settlement": 0,
+    "realized_pnl_usd": 0
+   },
+   "daily_loss_basis": "net",
+   "daily_net_pnl_tracked_usd": 1.3165,
+   "daily_gross_losses_tracked_usd": -0.465,
+   "halted_by_daily_loss_limit": false,
+   "halted_at": null,
+   "would_halt_gross": null,
+   "skips": {
+    "attempts": 48,
+    "leg1_no_fill": 34,
+    "skip_under_1_contract": 46,
+    "unwinds": 3,
+    "naked_held": 1,
+    "leg2_missed": 3,
+    "skip_cutoff": 60,
+    "book_used": 4,
+    "skip_edge_rounded": 2,
+    "skip_kfeed_no_quote": 61
+   },
+   "buying_power_now": {
+    "kalshi": 16.85,
+    "pm": 48.23
+   },
+   "open_positions": 0
+  },
+  "body": "{\"embeds\": [{\"title\": \"LIVE daily rollup 2026-12-14\", \"color\": 3447003, \"fields\": [{\"name\": \"1-5% bucket\", \"inline\": false, \"value\": \"attempts 45 | filled 14 | hedged 11 | no fill 31 | unwinds 3\\nwagered $47.85 | expected $-0.80 | realized $+1.32 | pending 0\"}, {\"name\": \"Over-5% bucket\", \"inline\": false, \"value\": \"attempts 3 | filled 0 | hedged 0 | no fill 3 | unwinds 0\\nwagered $0.00 | expected $+0.00 | realized $+0.00 | pending 0\"}, {\"name\": \"Daily limit\", \"inline\": false, \"value\": \"basis net | net $+1.32 | losses $-0.47 | halted False\"}]}], \"allowed_mentions\": {\"parse\": []}}"
+ },
+ "live": {
+  "summary": {
+   "date": "2026-12-14",
+   "generated_et": "2026-12-14 21:46:22",
+   "mode": "paper",
+   "fee_regime": "promo",
+   "fee_note": "PM US 0.0695 charged, 70% rebated (net 0.02085); Kalshi 0.07",
+   "normal_1_to_5pct": {
+    "attempts": 29,
+    "trades_filled": 1,
+    "fully_hedged": 0,
+    "leg1_missed": 28,
+    "leg2_missed_or_partial": 1,
+    "unwinds": 1,
+    "naked_contracts": 0,
+    "contracts_hedged": 0,
+    "wagered_usd": 1.76,
+    "expected_pnl_usd": -0.0506,
+    "unwind_pnl_usd": -0.0506,
+    "settled": 0,
+    "pending_settlement": 0,
+    "realized_pnl_usd": -0.0506
+   },
+   "over_5pct_bucket": {
+    "attempts": 3,
+    "trades_filled": 0,
+    "fully_hedged": 0,
+    "leg1_missed": 3,
+    "leg2_missed_or_partial": 0,
+    "unwinds": 0,
+    "naked_contracts": 0,
+    "contracts_hedged": 0,
+    "wagered_usd": 0.0,
+    "expected_pnl_usd": 0.0,
+    "unwind_pnl_usd": 0.0,
+    "settled": 0,
+    "pending_settlement": 0,
+    "realized_pnl_usd": 0
+   },
+   "daily_loss_basis": "gross",
+   "daily_net_pnl_tracked_usd": -0.0506,
+   "daily_gross_losses_tracked_usd": -0.0506,
+   "halted_by_daily_loss_limit": false,
+   "halted_at": null,
+   "would_halt_gross": null,
+   "skips": {
+    "skip_live_row_old": 145,
+    "skip_under_1_contract": 27,
+    "attempts": 32,
+    "leg1_no_fill": 31,
+    "skip_cutoff": 8,
+    "unwinds": 1,
+    "leg2_missed": 1,
+    "skip_edge_rounded": 1
+   },
+   "buying_power_now": {
+    "kalshi": 14.91,
+    "pm": 49.88
+   },
+   "open_positions": 0
+  },
+  "body": "{\"embeds\": [{\"title\": \"LIVE daily rollup 2026-12-14\", \"color\": 3447003, \"fields\": [{\"name\": \"1-5% bucket\", \"inline\": false, \"value\": \"attempts 29 | filled 1 | hedged 0 | no fill 28 | unwinds 1\\nwagered $1.76 | expected $-0.05 | realized $-0.05 | pending 0\"}, {\"name\": \"Over-5% bucket\", \"inline\": false, \"value\": \"attempts 3 | filled 0 | hedged 0 | no fill 3 | unwinds 0\\nwagered $0.00 | expected $+0.00 | realized $+0.00 | pending 0\"}, {\"name\": \"Daily limit\", \"inline\": false, \"value\": \"basis gross | net $-0.05 | losses $-0.05 | halted False\"}]}], \"allowed_mentions\": {\"parse\": []}}"
+ }
+}

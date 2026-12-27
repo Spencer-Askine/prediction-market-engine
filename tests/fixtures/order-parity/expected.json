@@ -1,0 +1,5071 @@
+{
+ "k_401_auth": [
+  {
+   "err": "AuthError",
+   "killed": false,
+   "msg": "Kalshi auth/permission failure: HTTP 401 authentication_error",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  },
+  {
+   "err": "LiveGateError",
+   "killed": false,
+   "msg": "Kalshi live gate closed: auth halted: HTTP 401 authentication_error",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_429_no_resend": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "9lIsJ5+Nh2Xel23Trupn7IDde0nl9tVAW0sMGXNuNezSt9XHrijGXrPrcUBZQHgp3jX7aNYCv3E0SfMv5s5iDQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278401200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9348,
+    "fee_charged": 0.0348,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0348,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 1.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9348
+    }
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_503_lookup_no_fill": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278340&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "+GEb0UBLIGZEcvuEFupgVK66oueJAySoV4lz/VusZXzSc1wP11vOlj/ym0KMmy0lywmkciUxitvtIckAhFzBAA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400300"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": null,
+    "cost_usd": 0.0,
+    "fee_charged": 0.0,
+    "fee_expected": 0.0,
+    "fee_net_expected": 0.0,
+    "filled_qty": 0.0,
+    "limit_price": 0.45,
+    "notes": [
+     "outcome confirmed by order lookup after http_503"
+    ],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "no_fill",
+    "yes_avg": null,
+    "yes_limit": 0.45
+   },
+   "slept": 0.3,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_balance_short": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "shard 2 buying power $1.00 (less $0.00 reserved) short of $0.94 + buffer",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_bbo_stale": [
+  {
+   "err": "CollarError",
+   "killed": false,
+   "msg": "BBO is stale or untimed",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_collar_above_ask": [
+  {
+   "err": "CollarError",
+   "killed": false,
+   "msg": "YES limit 0.5000 is more than 3 ticks above the ask 0.4600",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_daily_loss_entry_blocked_hedge_ok": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "daily loss limit reached ($5.00 losses today, both venues)",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ]
+   ],
+   "slept": 0.1,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 3.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  },
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "immediate_or_cancel"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9348,
+    "fee_charged": 0.0348,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0348,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 0.1,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 3.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_date_guard": [
+  {
+   "err": "LiveGateError",
+   "killed": false,
+   "msg": "Kalshi live gate closed: date guard: Kalshi live paused from 2027-01-01 (set resume_after_live_until after review)",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 3
+  }
+ ],
+ "k_dup_lookup_found": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278340&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "+GEb0UBLIGZEcvuEFupgVK66oueJAySoV4lz/VusZXzSc1wP11vOlj/ym0KMmy0lywmkciUxitvtIckAhFzBAA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400300"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9347,
+    "fee_charged": 0.0347,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0347,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [
+     "outcome confirmed by order lookup after order_already_exists"
+    ],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 0.3,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9347
+    }
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_entry_then_unwind": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9348,
+    "fee_charged": 0.0348,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0348,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9348
+    }
+   },
+   "unused_script": 0
+  },
+  {
+   "op": "advance"
+  },
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a2",
+      "count": "2.00",
+      "price": "0.4000",
+      "reduce_only": true,
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "ask",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "immediate_or_cancel"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "gB4cct7SQNh7TI4aW8u+8CgZwbUQclvH7ZUZZnwmJQG5JdniJudqf+RU3AlOaXnj3lxQBWgb0knpGlWsrg27BA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278403200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.4,
+    "cost_usd": 0.8,
+    "fee_charged": 0.0336,
+    "fee_expected": 0.0337,
+    "fee_net_expected": 0.0336,
+    "filled_qty": 2.0,
+    "limit_price": 0.4,
+    "notes": [],
+    "order_id": "ko-2",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.4,
+    "yes_limit": 0.4
+   },
+   "slept": 0,
+   "state": {
+    "last_order_wall": 1797278403.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 2,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_exchange_inactive": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "Kalshi shard 2 not trading",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ]
+   ],
+   "slept": 0.1,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_fill_no_price": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9347,
+    "fee_charged": 0.0347,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0347,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [
+     "no fill price reported; booked at our limit"
+    ],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9347
+    }
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_fok_buy_no_filled_no_price": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "3.00",
+      "price": "0.6300",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "ask",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.36,
+    "cost_usd": 1.13,
+    "fee_charged": 0.05,
+    "fee_expected": 0.0484,
+    "fee_net_expected": 0.05,
+    "filled_qty": 3.0,
+    "limit_price": 0.37,
+    "notes": [
+     "average_fill_price read as the NO-side price",
+     "average_fee_paid read as the order total"
+    ],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 3,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.64,
+    "yes_limit": 0.63
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 1.13
+    }
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_fok_buy_no_filled_yes_price": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "3.00",
+      "price": "0.6300",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "ask",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.37,
+    "cost_usd": 1.1589,
+    "fee_charged": 0.0489,
+    "fee_expected": 0.049,
+    "fee_net_expected": 0.0489,
+    "filled_qty": 3.0,
+    "limit_price": 0.37,
+    "notes": [],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 3,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.63,
+    "yes_limit": 0.63
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 1.1589
+    }
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_fok_buy_yes_filled": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9348,
+    "fee_charged": 0.0348,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0348,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9348
+    }
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_fok_fee_is_total": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "4.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 1.8693,
+    "fee_charged": 0.0693,
+    "fee_expected": 0.0694,
+    "fee_net_expected": 0.0693,
+    "filled_qty": 4.0,
+    "limit_price": 0.45,
+    "notes": [
+     "average_fee_paid read as the order total"
+    ],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 4,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 1.8693
+    }
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_fok_no_fill_409": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": null,
+    "cost_usd": null,
+    "fee_charged": 0.0,
+    "fee_expected": 0.0,
+    "fee_net_expected": 0.0,
+    "filled_qty": 0.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": null,
+    "reject_reason": "fill_or_kill_insufficient_resting_volume",
+    "req_qty": 2,
+    "retryable": false,
+    "state": null,
+    "status": "no_fill",
+    "yes_avg": null,
+    "yes_limit": 0.45
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_fractional_count": [
+  {
+   "err": "ValueError",
+   "killed": false,
+   "msg": "whole contracts only (got 1.5)",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_ioc_hedge_partial_cancel": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.5200",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "immediate_or_cancel"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "DELETE",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders/ko-1?market_ticker=KXBTCD-26DEC1417-T104999.99",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "H1DbbUb6IsAk29Zg9CFBoFSa5reAbsHMo8dQfYs1JF4bpsGeVj9rnYhTBR5VjHOGA2f7nWpgSxfw66gotEQEBA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278401200"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders/ko-1",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "HCWS5xam5oPlzkscB1bXuj1SaTfq00FwcOsTcjyE0rSUHESnuQbaDsBkI1iztYCpy8/FMnb3Zk7LsQQ5xmIPCw=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278401200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.52,
+    "cost_usd": 0.5375,
+    "fee_charged": 0.0175,
+    "fee_expected": 0.0175,
+    "fee_net_expected": 0.0175,
+    "filled_qty": 1.0,
+    "limit_price": 0.52,
+    "notes": [
+     "exchange left 1.00 open on an immediate_or_cancel order; cancelling it"
+    ],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "partial",
+    "yes_avg": 0.52,
+    "yes_limit": 0.52
+   },
+   "slept": 1.2,
+   "state": {
+    "last_order_wall": 1797278401.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_ioc_lookup_resting_cancel": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.5200",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "immediate_or_cancel"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278340&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "+GEb0UBLIGZEcvuEFupgVK66oueJAySoV4lz/VusZXzSc1wP11vOlj/ym0KMmy0lywmkciUxitvtIckAhFzBAA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400300"
+      ]
+     ]
+    ],
+    [
+     "DELETE",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders/ko-1?market_ticker=KXBTCD-26DEC1417-T104999.99",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "H1DbbUb6IsAk29Zg9CFBoFSa5reAbsHMo8dQfYs1JF4bpsGeVj9rnYhTBR5VjHOGA2f7nWpgSxfw66gotEQEBA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278401200"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders/ko-1",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "HCWS5xam5oPlzkscB1bXuj1SaTfq00FwcOsTcjyE0rSUHESnuQbaDsBkI1iztYCpy8/FMnb3Zk7LsQQ5xmIPCw=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278401200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": null,
+    "cost_usd": 0.0,
+    "fee_charged": 0.0,
+    "fee_expected": 0.0,
+    "fee_net_expected": 0.0,
+    "filled_qty": 0.0,
+    "limit_price": 0.52,
+    "notes": [
+     "outcome confirmed by order lookup after http_500"
+    ],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "no_fill",
+    "yes_avg": null,
+    "yes_limit": 0.52
+   },
+   "slept": 1.2,
+   "state": {
+    "last_order_wall": 1797278401.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_kill_after_open_blocks": [
+  {
+   "err": "KillSwitchError",
+   "killed": false,
+   "msg": "Kalshi kill switch file present; no orders",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9
+    }
+   },
+   "unused_script": 3
+  }
+ ],
+ "k_kill_auto_blocks_hedge": [
+  {
+   "err": "KillSwitchError",
+   "killed": false,
+   "msg": "Kalshi kill switch file present; no orders",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9
+    }
+   },
+   "unused_script": 3
+  }
+ ],
+ "k_kill_grace_expired": [
+  {
+   "err": "KillSwitchError",
+   "killed": false,
+   "msg": "Kalshi kill switch file present; no orders",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9
+    }
+   },
+   "unused_script": 3
+  }
+ ],
+ "k_kill_manual_grace_hedge": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "immediate_or_cancel"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9348,
+    "fee_charged": 0.0348,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0348,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  },
+  {
+   "err": "KillSwitchError",
+   "killed": false,
+   "msg": "Kalshi kill switch file present; no orders",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_leg_cap": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "leg cost $2.34 (incl. max fee) over the $2.00 per-leg cap",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_leg_cap_fee_edge": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "leg cost $2.03 (incl. max fee) over the $2.00 per-leg cap",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_live_disabled": [
+  {
+   "err": "LiveGateError",
+   "killed": false,
+   "msg": "Kalshi live gate closed: config live_enabled is not true",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 3
+  }
+ ],
+ "k_market_not_active": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "market KXBTCD-26DEC1417-T104999.99 is closed",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_no_arm": [
+  {
+   "err": "LiveGateError",
+   "killed": false,
+   "msg": "Kalshi live gate closed: arm file missing or wrong phrase",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 3
+  }
+ ],
+ "k_off_tick": [
+  {
+   "err": "CollarError",
+   "killed": false,
+   "msg": "YES price 0.4550 is not on the 0.01 tick",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_orders_per_day": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "max Kalshi orders per day reached (300)",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ]
+   ],
+   "slept": 0.1,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 300,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  },
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "max Kalshi orders per day reached (300)",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 300,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_pending_journal": [
+  {
+   "err": "LiveGateError",
+   "killed": false,
+   "msg": "Kalshi live gate closed: unresolved placements in the journal; run reconcile_startup()",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [
+     "pmpk-old"
+    ],
+    "unhedged": {}
+   },
+   "unused_script": 3
+  }
+ ],
+ "k_reject_400": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": null,
+    "cost_usd": null,
+    "fee_charged": 0.0,
+    "fee_expected": 0.0,
+    "fee_net_expected": 0.0,
+    "filled_qty": 0.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": null,
+    "reject_reason": "invalid_order bad price tick",
+    "req_qty": 2,
+    "retryable": false,
+    "state": null,
+    "status": "rejected",
+    "yes_avg": null,
+    "yes_limit": 0.45
+   },
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_sell_not_unwind": [
+  {
+   "err": "ValueError",
+   "killed": false,
+   "msg": "sells are only used to unwind",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_shard_mismatch": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "market is on shard 0 but config maps crypto to shard 2",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_throttle_two_orders": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "immediate_or_cancel"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "rPyCC3hHNF4OfH6rXic3bqdb/Gppqet4opguEGrkX34CYYxfK1SBBR/b1CjKEce/2mLKmIAMwLMN6DsSyFw7Aw=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400600"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9348,
+    "fee_charged": 0.0348,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0348,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 0.6,
+   "state": {
+    "last_order_wall": 1797278400.6,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  },
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a2",
+      "count": "1.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "immediate_or_cancel"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "gFYk5vjFLBLZLcxj5EJYQ9WS0EQ473QgBhwhlLkykN6b/voe9fae7JPsNczgYsxJDYJWOSbKYUoBeGMC0Ai2Cg=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278401600"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.4587,
+    "fee_charged": 0.0087,
+    "fee_expected": 0.0174,
+    "fee_net_expected": 0.0087,
+    "filled_qty": 1.0,
+    "limit_price": 0.45,
+    "notes": [],
+    "order_id": "ko-2",
+    "reject_reason": null,
+    "req_qty": 1,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 1.0,
+   "state": {
+    "last_order_wall": 1797278401.6,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 2,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_timeout_lookup_empty_ambiguous": [
+  {
+   "err": "AmbiguousOrderError",
+   "killed": true,
+   "msg": "Kalshi order outcome unknown after lookup. Kill switch on; check the Kalshi account by hand.",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278340&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "+GEb0UBLIGZEcvuEFupgVK66oueJAySoV4lz/VusZXzSc1wP11vOlj/ym0KMmy0lywmkciUxitvtIckAhFzBAA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400300"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278340&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "IyN8bfsTJDumdoAfujT8q5gzZ+p5MQXSmYmCXPs8ILqS/D1vY4841IDiWvh2/pZUkv8KOQ1Yi4Yd/0DcfMT4Bg=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278401300"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278340&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "JGc6WTMrwlLCYt3Vp51c0zQJr93OiXYLCxrS5RvhwtPRt6R6Tgq5iAEXR889GPN6oQJrCrSaDMDG/Cc7NJrDCA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278402300"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/fills?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278395&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "eJi4VCVWW5oaITdhPvRCORgzrzIAMrioYAE+Bv93hOuZr+kuL7hN5WD5GGd+TLstAgELuHCS9IwbPnxlFEqZAQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278402400"
+      ]
+     ]
+    ]
+   ],
+   "slept": 2.4,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [
+     "pmpk-0000000000000000000000a1"
+    ],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  },
+  {
+   "err": "KillSwitchError",
+   "killed": true,
+   "msg": "Kalshi kill switch file present; no orders",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [
+     "pmpk-0000000000000000000000a1"
+    ],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_timeout_lookup_found_filled": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/balance?exchange_index=2",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "2JiEPJmJqQFN6yDnsZwXwp1GBbDDtK7vCZ2TD52heQFx1ea95dsn/0CSydwEOOKppVU/OwhAEVy6xTH1XAH/AQ=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "external-api.kalshi.com/trade-api/v2/portfolio/events/orders",
+     {
+      "cancel_order_on_pause": true,
+      "client_order_id": "pmpk-0000000000000000000000a1",
+      "count": "2.00",
+      "price": "0.4500",
+      "self_trade_prevention_type": "taker_at_cross",
+      "side": "bid",
+      "ticker": "KXBTCD-26DEC1417-T104999.99",
+      "time_in_force": "fill_or_kill"
+     },
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "jeWuri1RBFR11IAoucLLj8dwkRWnaE3wFxoBraHR1siwNMp1L4Dg+wnm40PBqRNqmz1/KHUFnLp4C6fDQMR8AA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278340&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "+GEb0UBLIGZEcvuEFupgVK66oueJAySoV4lz/VusZXzSc1wP11vOlj/ym0KMmy0lywmkciUxitvtIckAhFzBAA=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400300"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/orders?ticker=KXBTCD-26DEC1417-T104999.99&min_ts=1797278340&limit=200",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "IyN8bfsTJDumdoAfujT8q5gzZ+p5MQXSmYmCXPs8ILqS/D1vY4841IDiWvh2/pZUkv8KOQ1Yi4Yd/0DcfMT4Bg=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278401300"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.45,
+    "cost_usd": 0.9348,
+    "fee_charged": 0.0348,
+    "fee_expected": 0.0347,
+    "fee_net_expected": 0.0348,
+    "filled_qty": 2.0,
+    "limit_price": 0.45,
+    "notes": [
+     "outcome confirmed by order lookup after network"
+    ],
+    "order_id": "ko-1",
+    "reject_reason": null,
+    "req_qty": 2,
+    "retryable": null,
+    "state": null,
+    "status": "filled",
+    "yes_avg": 0.45,
+    "yes_limit": 0.45
+   },
+   "slept": 1.3,
+   "state": {
+    "last_order_wall": 1797278400.2,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 0.9348
+    }
+   },
+   "unused_script": 0
+  }
+ ],
+ "k_unhedged_cap": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "unhedged exposure $9.50 + $0.94 over the $10.00 cap (both venues)",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ]
+   ],
+   "slept": 0.1,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  }
+ ],
+ "k_unhedged_overdue": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "unhedged exposure older than 10s: old",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ]
+   ],
+   "slept": 0.1,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {
+     "old": 0.9
+    }
+   },
+   "unused_script": 1
+  }
+ ],
+ "k_unwind_cap": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "unwind loss $1.04 over the $1.00 cap",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "k_unwind_no_position": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "selling 2 yes but 0.0 held on KXBTCD-26DEC1417-T104999.99",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/markets/KXBTCD-26DEC1417-T104999.99",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/exchange/status",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "external-api.kalshi.com/trade-api/v2/portfolio/positions?ticker=KXBTCD-26DEC1417-T104999.99&count_filter=position",
+     null,
+     [
+      [
+       "KALSHI-ACCESS-KEY",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "KALSHI-ACCESS-SIGNATURE",
+       "R7EWTqCqP1czzp6uyUJhdNwJrMtq1wvqRikpDJUvJDMWzKQMW0vR8m8NrTci1u+fUDOnA4sQX9PwBz4507wQBw=="
+      ],
+      [
+       "KALSHI-ACCESS-TIMESTAMP",
+       "1797278400200"
+      ]
+     ]
+    ]
+   ],
+   "slept": 0.2,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  }
+ ],
+ "k_wrong_arm_phrase": [
+  {
+   "err": "LiveGateError",
+   "killed": false,
+   "msg": "Kalshi live gate closed: arm file missing or wrong phrase",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 3
+  }
+ ],
+ "p_401_auth": [
+  {
+   "err": "AuthError",
+   "killed": false,
+   "msg": "Polymarket US auth failed: HTTP 401; check key files, clock, and that the signed path has no host or query",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_429_no_resend": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "DFz90jm07XTTIn0Cfa2fIXRB2g2s7b16/I38002KE5azHoiQkruwKywyjy57mE3n51/qy2Lhq3f/n3yH7uinCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278401250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.13,
+    "fee_charged": 0.03,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.009,
+    "filled_qty": 2.0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 1.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_503_unknown_resolved": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/orders/open?slugs=btc-up-dec14-1700",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "B9K05pv4O/bVWn66xVFf4hnKTv0Ld5Fx7As1tv3aUOWRDTphdNEfB9s+3kpJtjLl4cak/9DdAHotdIslsAeXDQ=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400500"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/portfolio/activities?marketSlug=btc-up-dec14-1700&types=ACTIVITY_TYPE_TRADE&limit=20",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "WQ/hvUZpCHfe04KcmxlIll4Msvaos3GhfqybTpRoQODH1gysEzxIfPsMlJSCmsNky5a2DGRTZylUcCLrP7u3Bg=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400750"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/order/pm-9",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "5ifiC0oqfDWhVkAIqpeEnIFafF0aAgE88hRRrqO7sKnlw3lRANFRXJ6crYYX6S+3G5UA3f5ZB+xfsJ38dl8kDw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278401000"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.13,
+    "fee_charged": 0.03,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.009,
+    "filled_qty": 2.0,
+    "limit_price": 0.55,
+    "notes": [
+     "ambiguous create resolved by open-orders lookup",
+     "fees estimated from order summary (avgPx), not per-fill"
+    ],
+    "order_id": "pm-9",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 1.0,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_aborted_no_resend": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "DFz90jm07XTTIn0Cfa2fIXRB2g2s7b16/I38002KE5azHoiQkruwKywyjy57mE3n51/qy2Lhq3f/n3yH7uinCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278401250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.13,
+    "fee_charged": 0.03,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.009,
+    "filled_qty": 2.0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 1.25,
+   "state": {
+    "last_order_wall": 1797278401.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "p_balance_short": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "buying power $1.00 (less $0.00 reserved) short of $1.13 + buffer",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_commission_reported": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.15,
+    "fee_charged": 0.05,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.015,
+    "filled_qty": 2.0,
+    "limit_price": 0.55,
+    "notes": [
+     "exchange commission 0.05 differs from formula 0.03"
+    ],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_daily_loss_entry": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "daily loss limit reached ($5.00 losses today)",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  }
+ ],
+ "p_date_guard": [
+  {
+   "err": "LiveGateError",
+   "killed": false,
+   "msg": "PM US live gate closed: date guard: PM US live paused from 2027-01-01 until the new fee is confirmed",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "p_entry_then_unwind": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.13,
+    "fee_charged": 0.03,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.009,
+    "filled_qty": 2.0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {
+     "t1": 1.13
+    }
+   },
+   "unused_script": 0
+  },
+  {
+   "op": "advance"
+  },
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5000"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-2"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "AaNYDgcmzittpKGRlJExtyoShxvfPdF4aNscWADvfaQXmZxLVmGkHCsYLXEvR8n6IHb0/9XKnvq4vWFzZIE2Aw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278402250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.5,
+    "cost_usd": 1.0,
+    "fee_charged": 0.03,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.009,
+    "filled_qty": 2.0,
+    "limit_price": 0.5,
+    "notes": [],
+    "order_id": "pm-2",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.5,
+    "yes_limit": 0.5
+   },
+   "slept": 0,
+   "state": {
+    "last_order_wall": 1797278402.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 2,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_fok_refused": [
+  {
+   "err": "FOKDisabledError",
+   "killed": false,
+   "msg": "PM US: FOK orders are disabled (HTTP 400); stopping PM US orders",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v2/orders",
+     {
+      "marketSlug": "btc-up-dec14-1700",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": "2",
+      "side": "BID",
+      "time_in_force": "TIME_IN_FORCE_FILL_OR_KILL"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "vv9NPVcbdY5W5Z7GxpgVb1EokGUXg/umYtpab4LvRX7vmGsBF1y82pdNZeMseR1La6WZQTx3BaK6qvh1ZuGNBw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_ioc_buy_no_partial": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_SHORT",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.6000"
+      },
+      "quantity": 3,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.4,
+    "cost_usd": 0.42,
+    "fee_charged": 0.02,
+    "fee_expected": 0.02,
+    "fee_net_expected": 0.006,
+    "filled_qty": 1.0,
+    "limit_price": 0.4,
+    "notes": [],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 3.0,
+    "retryable": null,
+    "state": "ORDER_STATE_CANCELED",
+    "status": "partial",
+    "yes_avg": 0.6,
+    "yes_limit": 0.6
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_ioc_buy_yes_filled": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.13,
+    "fee_charged": 0.03,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.009,
+    "filled_qty": 2.0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_ioc_no_fill": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": null,
+    "cost_usd": null,
+    "fee_charged": 0.0,
+    "fee_expected": 0.0,
+    "fee_net_expected": 0.0,
+    "filled_qty": 0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_CANCELED",
+    "status": "no_fill",
+    "yes_avg": null,
+    "yes_limit": 0.55
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_ioc_two_fills_fee_cap": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 3,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.7,
+    "fee_charged": 0.05,
+    "fee_expected": 0.05,
+    "fee_net_expected": 0.015,
+    "filled_qty": 3.0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 3.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_kill_manual_grace": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.13,
+    "fee_charged": 0.03,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.009,
+    "filled_qty": 2.0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_latency_reject": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": null,
+    "cost_usd": null,
+    "fee_charged": 0.0,
+    "fee_expected": 0.0,
+    "fee_net_expected": 0.0,
+    "filled_qty": 0.0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": null,
+    "reject_reason": "latency_reject",
+    "req_qty": 2.0,
+    "retryable": true,
+    "state": null,
+    "status": "rejected",
+    "yes_avg": null,
+    "yes_limit": 0.55
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_leg_cap": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "leg cost $2.07 over the $2.00 per-leg cap",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  }
+ ],
+ "p_maintenance": [
+  {
+   "err": "LiveGateError",
+   "killed": false,
+   "msg": "PM US live gate closed: Thursday maintenance window (06:00-08:00 ET)",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 2
+  }
+ ],
+ "p_market_closed": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "market btc-up-dec14-1700 is MARKET_STATUS_CLOSED",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  }
+ ],
+ "p_neterr_ambiguous": [
+  {
+   "err": "AmbiguousOrderError",
+   "killed": true,
+   "msg": "PM order outcome unknown after lookup and same-key resend. Kill switch on.",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/orders/open?slugs=btc-up-dec14-1700",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "B9K05pv4O/bVWn66xVFf4hnKTv0Ld5Fx7As1tv3aUOWRDTphdNEfB9s+3kpJtjLl4cak/9DdAHotdIslsAeXDQ=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400500"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/portfolio/activities?marketSlug=btc-up-dec14-1700&types=ACTIVITY_TYPE_TRADE&limit=20",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "WQ/hvUZpCHfe04KcmxlIll4Msvaos3GhfqybTpRoQODH1gysEzxIfPsMlJSCmsNky5a2DGRTZylUcCLrP7u3Bg=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400750"
+      ]
+     ]
+    ]
+   ],
+   "slept": 0.75,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [
+     "pmus-00000000000000000000000000000001"
+    ],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  },
+  {
+   "err": "KillSwitchError",
+   "killed": true,
+   "msg": "kill switch file present; no orders",
+   "ok": false,
+   "op": "place",
+   "reqs": [],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [
+     "pmus-00000000000000000000000000000001"
+    ],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_off_tick": [
+  {
+   "err": "CollarError",
+   "killed": false,
+   "msg": "YES price 0.5550 is not on the 0.01 tick",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ]
+   ],
+   "slept": 0,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  }
+ ],
+ "p_pending_settle": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/order/pm-1",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "j0FjnSyGrvb4sg7K38pRByTIz+6nMp+I37h6z+VWQhZ4we2qxf8rSeAwfL2LIf8dujDDRVRb8qpqf8CA87c6Aw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400500"
+      ]
+     ]
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/order/pm-1",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "mVz02XMCWSd8C9k1rjh6BCIG/DrAF5evWRtPAqL6YysY51FhSiNIITXFl47bfYPH2RJPLU1dBAFxZPkfhCT1AA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278401500"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": 0.55,
+    "cost_usd": 1.13,
+    "fee_charged": 0.03,
+    "fee_expected": 0.03,
+    "fee_net_expected": 0.009,
+    "filled_qty": 2.0,
+    "limit_price": 0.55,
+    "notes": [
+     "fees estimated from order summary (avgPx), not per-fill"
+    ],
+    "order_id": "pm-1",
+    "reject_reason": null,
+    "req_qty": 2.0,
+    "retryable": null,
+    "state": "ORDER_STATE_FILLED",
+    "status": "filled",
+    "yes_avg": 0.55,
+    "yes_limit": 0.55
+   },
+   "slept": 1.5,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_reject_400": [
+  {
+   "killed": false,
+   "ok": true,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/account/balances",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "Z3Hp4X5DJPE1unWNf9EhbE7AZqGiQI/C64F3rYwyk+kUqITc43K9bzZuvDiNn7zFnI1PzLpJVTsqoGGWdFDSCA=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ],
+    [
+     "POST",
+     "api.polymarket.us/v1/orders",
+     {
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "marketSlug": "btc-up-dec14-1700",
+      "maxBlockTime": "2",
+      "price": {
+       "currency": "USD",
+       "value": "0.5500"
+      },
+      "quantity": 2,
+      "synchronousExecution": true,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "type": "ORDER_TYPE_LIMIT"
+     },
+     [
+      [
+       "Idempotency-Key",
+       "pmus-00000000000000000000000000000001"
+      ],
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "yvWHfSsLNrmh7OWz7858hktP+uWlM1Sd3lm1ubxY1HqKYs2nvGL7QJ8IJ3H/M2Yb9nw9gwnKaaKKtFWXsbm9Bw=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "res": {
+    "avg_price": null,
+    "cost_usd": null,
+    "fee_charged": 0.0,
+    "fee_expected": 0.0,
+    "fee_net_expected": 0.0,
+    "filled_qty": 0.0,
+    "limit_price": 0.55,
+    "notes": [],
+    "order_id": null,
+    "reject_reason": "INSUFFICIENT_FUNDS",
+    "req_qty": 2.0,
+    "retryable": false,
+    "state": null,
+    "status": "rejected",
+    "yes_avg": null,
+    "yes_limit": 0.55
+   },
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 1797278400.25,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 1,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 0
+  }
+ ],
+ "p_unwind_no_position": [
+  {
+   "err": "LimitError",
+   "killed": false,
+   "msg": "nothing held on the yes side of btc-up-dec14-1700; a sell would open the other side",
+   "ok": false,
+   "op": "place",
+   "reqs": [
+    [
+     "GET",
+     "gateway.polymarket.us/v1/market/slug/btc-up-dec14-1700",
+     null,
+     []
+    ],
+    [
+     "GET",
+     "api.polymarket.us/v1/portfolio/positions?market=btc-up-dec14-1700",
+     null,
+     [
+      [
+       "X-PM-Access-Key",
+       "00000000-0000-0000-0000-000000000000"
+      ],
+      [
+       "X-PM-Signature",
+       "7jdf5wziRXMSlvmkQzqiw3a7tChArJWOV/zz3ajC6FqxV0J3QjAXjWbRE2TFZssaxviSAtNLRPfYsdFBptj4DQ=="
+      ],
+      [
+       "X-PM-Timestamp",
+       "1797278400250"
+      ]
+     ]
+    ]
+   ],
+   "slept": 0.25,
+   "state": {
+    "last_order_wall": 0.0,
+    "losses_today": 0.0,
+    "open_orders": [],
+    "orders_today": 0,
+    "pending": [],
+    "unhedged": {}
+   },
+   "unused_script": 1
+  }
+ ]
+}

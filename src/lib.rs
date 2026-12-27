@@ -1,0 +1,30 @@
+//! pm-rust: latency-critical path of the Kalshi <-> Polymarket US arb trader.
+//! Port of the Python trader (pt129 staged spec: sim.py, executor.py, kfeed.py, orders/*.py, fees.py).
+//! See DESIGN.md.
+pub mod tm;
+pub mod pyfmt;
+pub mod fees;
+pub mod config;
+pub mod row;
+pub mod bookidx;
+pub mod engine;
+pub mod risk;
+pub mod orders;
+pub mod sign;
+pub mod kbook;
+pub mod pmbook;
+pub mod matcher;
+pub mod feeds;
+pub mod maker;
+pub mod fill_probe;
+pub mod discovery;
+pub mod lifecycle;
+pub mod ipc;
+pub mod streamcsv;
+pub mod exec;
+pub mod live;
+pub mod wire_capture;
+#[cfg(test)] mod risk_tests;
+pub mod notify;
+#[cfg(test)] mod discovery_tests;
+#[cfg(test)] mod lifecycle_tests;

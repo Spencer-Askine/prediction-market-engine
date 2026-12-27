@@ -1,0 +1,158 @@
+{
+ "with_miss": {
+  "hedged_basic": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 Hedged \\u00b7 BTC \\u2265 104,999.99\", \"color\": 3066993, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 0.75%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.015 (+0.75%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge 249 ms\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0001 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "hedged_over5_two_tries": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 \\u26a0\\ufe0f >5% edge \\u00b7 Hedged \\u00b7 BTC \\u2265 104,999.99\", \"color\": 10181046, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"6.12% \\u2192 0.75%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.015 (+0.75%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge 1258 ms (2 tries)\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0002 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "hedged_pm_first_no_timing": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 Hedged \\u00b7 BTC \\u2265 104,999.99\", \"color\": 3066993, \"fields\": [{\"name\": \"Leg 1 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.44](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 1.77%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.015 (+0.75%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 \\u2014\\nhedge \\u2014\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0003 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "leg1_no_fill": [
+   {
+    "route": "miss",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u26aa Leg-1 no fill \\u00b7 BTC \\u2265 104,999.99\", \"color\": 9807270, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45 seen](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52 seen](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 \\u2014\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"$0.00 (nothing filled)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 \\u2014\\nhedge \\u2014\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0004 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "unwound_three_tries": [
+   {
+    "route": "miss",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\ud83d\\udd34 Unwound \\u00b7 BTC \\u2265 104,999.99\", \"color\": 15158332, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52 seen](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 \\u2014\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"-$0.115 (-5.78%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge no fill (3 tries)\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1,ko-2\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0005 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "partial_naked": [
+   {
+    "route": "miss",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\ud83d\\udfe0 Partial hedge 1/2, rest unwound + 1 held naked \\u00b7 BTC \\u2265 104,999.99\", \"color\": 15105570, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 -1.50%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.006 (+0.31%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge \\u2014\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0006 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "eth_le_small_strike": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 Hedged \\u00b7 ETH \\u2264 3,000\", \"color\": 3066993, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi Yes ETH <= 3000 @ 0.45](https://kalshi.com/markets/kxeth/kxeth-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US No ETH <= 3000 @ 0.52](https://polymarket.us/event/eth-weird-slug)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"1.00% \\u2192 0.75%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"-$0.002 (-0.10%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge 249 ms\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"bad\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0007 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "no_market_ids": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 Hedged \\u00b7 BTC \\u2265 104,999.99\", \"color\": 3066993, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"Kalshi No BTC >= 104999.99 @ 0.45\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"PM US Yes BTC >= 104999.99 @ 0.52\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 0.75%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.015 (+0.75%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge 501 ms\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}], \"footer\": {\"text\": \"LIVE mode | trade t-0008 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "stale_old_t_end": [],
+  "stale_before_start": [],
+  "duplicate_of_hedged_basic": [],
+  "rollup_normal": [
+   {
+    "route": "miss",
+    "body": "{\"embeds\": [{\"title\": \"LIVE daily rollup 2026-12-14\", \"color\": 3447003, \"fields\": [{\"name\": \"1-5% bucket\", \"inline\": false, \"value\": \"attempts 7 | filled 5 | hedged 4 | no fill 2 | unwinds 1\\nwagered $9.70 | expected $+0.05 | realized $-0.11 | pending 4\"}, {\"name\": \"Over-5% bucket\", \"inline\": false, \"value\": \"attempts 0 | filled 0 | hedged 0 | no fill 0 | unwinds 0\\nwagered $0.00 | expected $+0.00 | realized $+0.00 | pending 0\"}, {\"name\": \"Daily limit\", \"inline\": false, \"value\": \"basis gross | net $-0.11 | losses $+0.11 | halted False\"}]}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "rollup_halted": [
+   {
+    "route": "miss",
+    "body": "{\"embeds\": [{\"title\": \"LIVE daily rollup 2026-12-15\", \"color\": 3447003, \"fields\": [{\"name\": \"1-5% bucket\", \"inline\": false, \"value\": \"attempts 30 | filled 25 | hedged 20 | no fill 5 | unwinds 5\\nwagered $48.51 | expected $-5.12 | realized $-5.00 | pending 20\"}, {\"name\": \"Over-5% bucket\", \"inline\": false, \"value\": \"attempts 1 | filled 1 | hedged 1 | no fill 0 | unwinds 0\\nwagered $1.90 | expected $+0.12 | realized $+0.00 | pending 1\"}, {\"name\": \"Daily limit\", \"inline\": false, \"value\": \"basis gross | net $-5.00 | losses $+5.00 | halted True | losses-only would have halted at 2026-12-15 11:02:03.004\"}]}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "halt_kalshi": [
+   {
+    "route": "miss",
+    "body": "{\"embeds\": [{\"title\": \"Kalshi LIVE HALTED - new entries stopped\", \"color\": 15158332, \"fields\": [{\"name\": \"Why\", \"value\": \"AmbiguousOrderError: Kalshi order outcome unknown after lookup. Kill switch on; check the Kalshi account by hand.\", \"inline\": false}, {\"name\": \"Next\", \"value\": \"Check the Kalshi position by hand before clearing the kill file.\", \"inline\": false}]}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "halt_pm_long": [
+   {
+    "route": "miss",
+    "body": "{\"embeds\": [{\"title\": \"PM US LIVE HALTED - new entries stopped\", \"color\": 15158332, \"fields\": [{\"name\": \"Why\", \"value\": \"FOKDisabledError: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\", \"inline\": false}, {\"name\": \"Next\", \"value\": \"Check the PM US position by hand before clearing the kill file.\", \"inline\": false}]}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "halt_pm_again_ignored": []
+ },
+ "no_miss": {
+  "hedged_basic": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 Hedged \\u00b7 BTC \\u2265 104,999.99\", \"color\": 3066993, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 0.75%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.015 (+0.75%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge 249 ms\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0001 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "hedged_over5_two_tries": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 \\u26a0\\ufe0f >5% edge \\u00b7 Hedged \\u00b7 BTC \\u2265 104,999.99\", \"color\": 10181046, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"6.12% \\u2192 0.75%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.015 (+0.75%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge 1258 ms (2 tries)\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0002 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "hedged_pm_first_no_timing": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 Hedged \\u00b7 BTC \\u2265 104,999.99\", \"color\": 3066993, \"fields\": [{\"name\": \"Leg 1 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.44](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 1.77%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.015 (+0.75%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 \\u2014\\nhedge \\u2014\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0003 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "leg1_no_fill": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u26aa Leg-1 no fill \\u00b7 BTC \\u2265 104,999.99\", \"color\": 9807270, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45 seen](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52 seen](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 \\u2014\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"$0.00 (nothing filled)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 \\u2014\\nhedge \\u2014\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0004 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "unwound_three_tries": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\ud83d\\udd34 Unwound \\u00b7 BTC \\u2265 104,999.99\", \"color\": 15158332, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52 seen](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 \\u2014\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"-$0.115 (-5.78%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge no fill (3 tries)\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1,ko-2\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0005 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "partial_naked": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\ud83d\\udfe0 Partial hedge 1/2, rest unwound + 1 held naked \\u00b7 BTC \\u2265 104,999.99\", \"color\": 15105570, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi No BTC >= 104999.99 @ 0.45](https://kalshi.com/markets/kxbtcd/kxbtcd-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US Yes BTC >= 104999.99 @ 0.52](https://polymarket.us/event/btc-above-day-2026-12-14)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 -1.50%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.006 (+0.31%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge \\u2014\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0006 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "eth_le_small_strike": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 Hedged \\u00b7 ETH \\u2264 3,000\", \"color\": 3066993, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"[Kalshi Yes ETH <= 3000 @ 0.45](https://kalshi.com/markets/kxeth/kxeth-26dec1417)\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"[PM US No ETH <= 3000 @ 0.52](https://polymarket.us/event/eth-weird-slug)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"1.00% \\u2192 0.75%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"-$0.002 (-0.10%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge 249 ms\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"bad\", \"inline\": true}, {\"name\": \"PM US order ids\", \"value\": \"po-1\", \"inline\": false}, {\"name\": \"Kalshi order ids\", \"value\": \"ko-1\", \"inline\": false}], \"footer\": {\"text\": \"LIVE mode | trade t-0007 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "no_market_ids": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"[Taker] \\u2705 Hedged \\u00b7 BTC \\u2265 104,999.99\", \"color\": 3066993, \"fields\": [{\"name\": \"Leg 1 \\u00b7 Kalshi\", \"value\": \"Kalshi No BTC >= 104999.99 @ 0.45\", \"inline\": true}, {\"name\": \"Leg 2 \\u00b7 PM US\", \"value\": \"PM US Yes BTC >= 104999.99 @ 0.52\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Edge seen \\u2192 entered\", \"value\": \"2.73% \\u2192 0.75%\", \"inline\": true}, {\"name\": \"Est. gain\", \"value\": \"+$0.015 (+0.75%)\", \"inline\": true}, {\"name\": \"\\u200b\", \"value\": \"\\u200b\", \"inline\": false}, {\"name\": \"Seen \\u2192 fill\", \"value\": \"leg 1 142 ms\\nhedge 501 ms\", \"inline\": true}, {\"name\": \"Resolves\", \"value\": \"Mon Dec 14, 5:00 PM ET\", \"inline\": true}], \"footer\": {\"text\": \"LIVE mode | trade t-0008 | PM US leg LIVE | Kalshi leg LIVE\"}}], \"content\": \"<@000000000000000000>\", \"allowed_mentions\": {\"parse\": [], \"users\": [\"000000000000000000\"]}}"
+   }
+  ],
+  "stale_old_t_end": [],
+  "stale_before_start": [],
+  "duplicate_of_hedged_basic": [],
+  "rollup_normal": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"LIVE daily rollup 2026-12-14\", \"color\": 3447003, \"fields\": [{\"name\": \"1-5% bucket\", \"inline\": false, \"value\": \"attempts 7 | filled 5 | hedged 4 | no fill 2 | unwinds 1\\nwagered $9.70 | expected $+0.05 | realized $-0.11 | pending 4\"}, {\"name\": \"Over-5% bucket\", \"inline\": false, \"value\": \"attempts 0 | filled 0 | hedged 0 | no fill 0 | unwinds 0\\nwagered $0.00 | expected $+0.00 | realized $+0.00 | pending 0\"}, {\"name\": \"Daily limit\", \"inline\": false, \"value\": \"basis gross | net $-0.11 | losses $+0.11 | halted False\"}]}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "rollup_halted": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"LIVE daily rollup 2026-12-15\", \"color\": 3447003, \"fields\": [{\"name\": \"1-5% bucket\", \"inline\": false, \"value\": \"attempts 30 | filled 25 | hedged 20 | no fill 5 | unwinds 5\\nwagered $48.51 | expected $-5.12 | realized $-5.00 | pending 20\"}, {\"name\": \"Over-5% bucket\", \"inline\": false, \"value\": \"attempts 1 | filled 1 | hedged 1 | no fill 0 | unwinds 0\\nwagered $1.90 | expected $+0.12 | realized $+0.00 | pending 1\"}, {\"name\": \"Daily limit\", \"inline\": false, \"value\": \"basis gross | net $-5.00 | losses $+5.00 | halted True | losses-only would have halted at 2026-12-15 11:02:03.004\"}]}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "halt_kalshi": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"Kalshi LIVE HALTED - new entries stopped\", \"color\": 15158332, \"fields\": [{\"name\": \"Why\", \"value\": \"AmbiguousOrderError: Kalshi order outcome unknown after lookup. Kill switch on; check the Kalshi account by hand.\", \"inline\": false}, {\"name\": \"Next\", \"value\": \"Check the Kalshi position by hand before clearing the kill file.\", \"inline\": false}]}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "halt_pm_long": [
+   {
+    "route": "live",
+    "body": "{\"embeds\": [{\"title\": \"PM US LIVE HALTED - new entries stopped\", \"color\": 15158332, \"fields\": [{\"name\": \"Why\", \"value\": \"FOKDisabledError: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\", \"inline\": false}, {\"name\": \"Next\", \"value\": \"Check the PM US position by hand before clearing the kill file.\", \"inline\": false}]}], \"allowed_mentions\": {\"parse\": []}}"
+   }
+  ],
+  "halt_pm_again_ignored": []
+ }
+}

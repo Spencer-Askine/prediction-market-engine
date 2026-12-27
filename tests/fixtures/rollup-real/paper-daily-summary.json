@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "generated_et": "2026-12-14 21:34:19",
+  "mode": "paper",
+  "fee_regime": "promo",
+  "fee_note": "PM US 0.0695 charged, 70% rebated (net 0.02085); Kalshi 0.07",
+  "normal_1_to_5pct": {
+    "attempts": 45,
+    "trades_filled": 14,
+    "fully_hedged": 11,
+    "leg1_missed": 31,
+    "leg2_missed_or_partial": 3,
+    "unwinds": 3,
+    "naked_contracts": 3,
+    "contracts_hedged": 38,
+    "wagered_usd": 47.85,
+    "expected_pnl_usd": -0.8009,
+    "unwind_pnl_usd": -2.5824,
+    "settled": 12,
+    "pending_settlement": 0,
+    "realized_pnl_usd": 1.3165
+  },
+  "over_5pct_bucket": {
+    "attempts": 3,
+    "trades_filled": 0,
+    "fully_hedged": 0,
+    "leg1_missed": 3,
+    "leg2_missed_or_partial": 0,
+    "unwinds": 0,
+    "naked_contracts": 0,
+    "contracts_hedged": 0,
+    "wagered_usd": 0.0,
+    "expected_pnl_usd": 0.0,
+    "unwind_pnl_usd": 0.0,
+    "settled": 0,
+    "pending_settlement": 0,
+    "realized_pnl_usd": 0
+  },
+  "daily_loss_basis": "net",
+  "daily_net_pnl_tracked_usd": 1.3165,
+  "daily_gross_losses_tracked_usd": -0.465,
+  "halted_by_daily_loss_limit": false,
+  "halted_at": null,
+  "would_halt_gross": null,
+  "skips": {
+    "attempts": 48,
+    "leg1_no_fill": 34,
+    "skip_under_1_contract": 46,
+    "unwinds": 3,
+    "naked_held": 1,
+    "leg2_missed": 3,
+    "skip_cutoff": 60,
+    "book_used": 4,
+    "skip_edge_rounded": 2,
+    "skip_kfeed_no_quote": 61
+  },
+  "buying_power_now": {
+    "kalshi": 16.85,
+    "pm": 48.23
+  },
+  "open_positions": 0
+}

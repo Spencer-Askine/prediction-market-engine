@@ -1,0 +1,41 @@
+# build output
+/target/
+target/
+**/target/
+
+# secrets and credentials - never commit
+secrets/
+demo-secrets/
+**/secrets/
+**/demo-secrets/
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*webhook*.txt
+id_rsa*
+id_ed25519*
+
+# live state / journals / logs
+*.journal
+journal*
+state/
+*-state/
+*.jsonl
+*.log
+logs/
+KILL
+*_KILL
+NO_RESTART
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
